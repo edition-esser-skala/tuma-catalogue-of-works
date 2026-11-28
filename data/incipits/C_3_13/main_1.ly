@@ -6,7 +6,7 @@ notes = \relative c' {
   \key f \major \time 4/4 \tempoMarkup "Andante"
   f4^\partTrbi g8 a g c, \grace c' b8.\trill a16
   a4 r16 f g a d, f g a b a g f \gotoBar "5"
-  \set Staff.forceClef = ##t \clef alto \autoBeamOff
+  \fC \autoBeamOff
     f4^\partAs g8 a g c, b'8. a16
   a4 r8 a d, b'16[ a] g[ f] e[ d]
 }

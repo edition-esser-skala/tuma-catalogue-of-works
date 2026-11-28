@@ -6,7 +6,7 @@ notes = \relative c' {
   \key g \minor \time 4/4 \tempoMarkup "Tempo moderato"
   d4^\partTrbi g8. a16 fis8 g es8.\trill es16
   d4 r8 g~ g16 fis a g fis es! d c \gotoBar "7"
-  b b' a g fis8.\trill g16 \set Staff.forceClef = ##t \clef alto \autoBeamOff d4^\partAs g8. a16
+  b b' a g fis8.\trill g16 \fC \clef alto \autoBeamOff d4^\partAs g8. a16
   fis8 g es8. es16 d4 r8 g
 }
 

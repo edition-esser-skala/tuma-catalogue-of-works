@@ -6,7 +6,7 @@ notes = \relative c' {
   \key fis \minor \time 3/2 \tempoMarkup "Largo"
   cis'2^\partVii a'4( gis) fis2~
   fis e d
-  \set Staff.forceClef = ##t e2^\partVi cis'4( h) a2~
+  \fC e2^\partVi cis'4( h) a2~
   a gis fis
 }
 
