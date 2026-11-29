@@ -3,8 +3,8 @@
 
 notes = \relative c' {
   \clef soprano
-  \key g \major \time 4/4 \autoBeamOff
-  r4 d'2^\partSc d4
+  \key g \major \time 4/4 \autoBeamOff \tempoMarkup "Adagio"
+  r4^\partSc d'2 d4
   d2 r
   r4 d d8[ cis] c4
   h4. h8 a2
