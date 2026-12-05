@@ -8,6 +8,7 @@ notes = \relative c' {
   b,4 as' g
   b \grace b as2
   f'4 as, g
+  c c4. d16 es
 }
 
 \score {
