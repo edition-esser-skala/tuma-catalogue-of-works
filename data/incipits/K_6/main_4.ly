@@ -8,6 +8,8 @@ notes = \relative c' {
   a,4.
   a'8. h16 a8
   a,4.
+  a'8. h16 a8
+  a,4.
 }
 
 \score {
