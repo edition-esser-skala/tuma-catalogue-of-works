@@ -47,6 +47,7 @@
         <contributor>
           <persName role="composer" auth="GND" auth.uri="http://d-nb.info/gnd" codedval="118624539">Franti&#x161;ek Ign&#xE1;c Anton&#xED;n T&#x16F;ma</persName>
           <persName role="composer" auth="GND" auth.uri="http://d-nb.info/gnd" codedval="120729180">Matthias Georg Monn</persName>
+          <persName role="composer" auth="GND" auth.uri="http://d-nb.info/gnd" codedval="118544489">Georg Friedrich H&#xE4;ndel</persName>
           <corpName role=""/>
         </contributor>
         <creation>
@@ -68,13 +69,17 @@
             <genre>inventory</genre>
             <ref targettype="pandoc-citation">@MelkInv [vol. V, no. 1438]</ref>
           </bibl>
+          <bibl>
+            <genre>reference</genre>
+            <ref targettype="pandoc-citation">@Marx2017 [p. 261f]</ref>
+          </bibl>
         </biblList>
         <notesStmt>
           <annot type="links">
             <ptr mimetype=""/>
           </annot>
           <annot type="general_description">
-            <p>This work is attributed to Monn in the A-M source. By contrast, the sources in A-Wgm and D-B only comprise the third and second movement; the former source is attributed to T&#x16F;ma.</p>
+            <p>This work is either attributed to Monn (A-M), H&#xE4;ndel (D-B, D-Mbs), or T&#x16F;ma (A-Wgm, D-Mbs). The source in A-Wgm and one of the D-Mbs sources only comprise the third and second movement.</p>
           </annot>
         </notesStmt>
         <classification>
@@ -440,6 +445,145 @@
         </classification>
         <itemList>
           <item>
+            <identifier label="RISM">452014301</identifier>
+            <physDesc>
+              <extent>3 parts</extent>
+              <titlePage label="[wrapper = b part, fol. 1r]">
+                <p>Trio: | Violino Primo. | Violino Secondo. | e | Ba&#x17F;so: | Del Sig:|r|e Hendl: | [incipit]</p>
+              </titlePage>
+              <dimensions>
+                <locusGrp>
+                  <locus/>
+                </locusGrp>
+                <height quantity="31.5" unit="cm">31.5 (height in cm)</height>
+                <width quantity="22.5" unit="cm">22.5 (height in cm)</width>
+                <term/>
+                <extent> lines</extent>
+              </dimensions>
+              <dimensions/>
+              <handList>
+                <hand xmlns:xl="http://www.w3.org/1999/xlink" xmlns:xs="http://www.w3.org/2001/XMLSchema" medium="brown ink" type="main">unidentified</hand>
+              </handList>
+              <physMedium>
+                <p>hand-ruled paper, 10 staves (11 mm)</p>
+              </physMedium>
+            </physDesc>
+            <physLoc>
+              <repository>
+                <corpName role=""/>
+                <geogName role=""/>
+                <identifier auth="RISM" auth.uri="http://www.rism.info">D-B</identifier>
+                <ptr target="http://resolver.staatsbibliothek-berlin.de/SBB0001500200000000" mimetype="" label="digitized version"/>
+              </repository>
+              <identifier>Mus.ms. 9101/2 (2)</identifier>
+            </physLoc>
+            <notesStmt>
+              <annot type="source_description">
+                <p>vl 1 (6), vl 2 (6), b (6)</p>
+              </annot>
+              <annot type="links">
+                <ptr mimetype=""/>
+              </annot>
+            </notesStmt>
+            <componentList/>
+          </item>
+        </itemList>
+        <componentList/>
+        <relationList>
+          <relation rel="isEmbodimentOf"/>
+        </relationList>
+      </manifestation>
+      <manifestation>
+        <identifier/>
+        <titleStmt>
+          <title>Manuscript copy</title>
+        </titleStmt>
+        <pubStmt>
+          <publisher/>
+          <pubPlace/>
+          <date isodate="1800">ca. 1800</date>
+        </pubStmt>
+        <classification>
+          <termList>
+            <term>Notated music</term>
+            <term>Manuscript</term>
+            <term>Copy</term>
+            <term>Score</term>
+            <term>Fair copy</term>
+            <term>Complete</term>
+          </termList>
+        </classification>
+        <itemList>
+          <item>
+            <identifier label="RISM">452014303</identifier>
+            <physDesc>
+              <extent>1 full score</extent>
+              <titlePage label="[wrapper = b part, fol. 1r]">
+                <p>Trio | a | 2 Violino | e | Basso | di | G. Haendl.</p>
+              </titlePage>
+              <dimensions>
+                <locusGrp>
+                  <locus/>
+                </locusGrp>
+                <height quantity="24" unit="cm">24 (height in cm)</height>
+                <width quantity="19.5" unit="cm">19.5 (width in cm)</width>
+                <term/>
+                <extent> lines</extent>
+              </dimensions>
+              <dimensions/>
+              <handList>
+                <hand xmlns:xl="http://www.w3.org/1999/xlink" xmlns:xs="http://www.w3.org/2001/XMLSchema" medium="brown ink" type="main">unidentified</hand>
+              </handList>
+              <physMedium>
+                <p>hand-ruled paper</p>
+              </physMedium>
+            </physDesc>
+            <physLoc>
+              <repository>
+                <corpName role=""/>
+                <geogName role=""/>
+                <identifier auth="RISM" auth.uri="http://www.rism.info">D-B</identifier>
+              </repository>
+              <identifier>Mus.ms. 9101/4</identifier>
+            </physLoc>
+            <notesStmt>
+              <annot type="source_description">
+                <p>full score (6 fol.)</p>
+              </annot>
+              <annot type="links">
+                <ptr mimetype=""/>
+              </annot>
+            </notesStmt>
+            <componentList/>
+          </item>
+        </itemList>
+        <componentList/>
+        <relationList>
+          <relation rel="isEmbodimentOf"/>
+        </relationList>
+      </manifestation>
+      <manifestation>
+        <identifier/>
+        <titleStmt>
+          <title>Manuscript copy</title>
+        </titleStmt>
+        <pubStmt>
+          <publisher/>
+          <pubPlace/>
+          <date isodate="1800">ca. 1800</date>
+        </pubStmt>
+        <classification>
+          <termList>
+            <term>Notated music</term>
+            <term>Manuscript</term>
+            <term>Copy</term>
+            <term>Parts</term>
+            <term>Fair copy</term>
+            <term>Complete</term>
+          </termList>
+        </classification>
+        <itemList>
+          <item>
             <identifier label="RISM">450100635</identifier>
             <physDesc>
               <extent>3 parts</extent>
@@ -477,8 +621,79 @@
             <notesStmt>
               <annot type="source_description">
                 <p>This source comprises seven works by different authors. The current work is written on the following folios: vl 1, fol. 7v&#x2013;8r; vl 2, fol. 7v&#x2013;8r; b: fol. 7v&#x2013;8r.</p>
-                <p>only comprises <rend fontstyle="italic">Largo</rend> and <rend fontstyle="italic">Presto</rend></p>
+                <p>only comprises <rend fontstyle="italic">Largo</rend> and <rend fontstyle="italic">Presto</rend>
+                                </p>
                 <p>catalogued according to RISM entry</p>
+              </annot>
+              <annot type="links">
+                <ptr mimetype=""/>
+              </annot>
+            </notesStmt>
+            <componentList/>
+          </item>
+        </itemList>
+        <componentList/>
+        <relationList>
+          <relation rel="isEmbodimentOf"/>
+        </relationList>
+      </manifestation>
+      <manifestation>
+        <identifier/>
+        <titleStmt>
+          <title>Manuscript copy</title>
+        </titleStmt>
+        <pubStmt>
+          <publisher/>
+          <pubPlace/>
+          <date notbefore="1770" notafter="1800">1770&#x2013;1800</date>
+        </pubStmt>
+        <classification>
+          <termList>
+            <term>Notated music</term>
+            <term>Manuscript</term>
+            <term>Copy</term>
+            <term>Parts</term>
+            <term>Fair copy</term>
+            <term>Excerpt</term>
+          </termList>
+        </classification>
+        <itemList>
+          <item>
+            <identifier label="RISM">450056928</identifier>
+            <physDesc>
+              <extent>3 parts</extent>
+              <titlePage label="[wrapper = b part, fol. 1r]">
+                <p>Trio | &#xE0; | 2. Violini | e | Ba&#x17F;so | Di Sig|e H&#xE4;ndl | [incipit]</p>
+              </titlePage>
+              <dimensions>
+                <locusGrp>
+                  <locus/>
+                </locusGrp>
+                <height quantity="30" unit="cm">30 (height in cm)</height>
+                <width quantity="21.5" unit="cm">21.5 (height in cm)</width>
+                <term/>
+                <extent> lines</extent>
+              </dimensions>
+              <dimensions/>
+              <handList>
+                <hand xmlns:xl="http://www.w3.org/1999/xlink" xmlns:xs="http://www.w3.org/2001/XMLSchema" medium="brown ink" type="main">unidentified</hand>
+              </handList>
+              <physMedium>
+                <p>hand-ruled paper, 10 staves (12 mm)</p>
+              </physMedium>
+            </physDesc>
+            <physLoc>
+              <repository>
+                <corpName role=""/>
+                <geogName role=""/>
+                <identifier auth="RISM" auth.uri="http://www.rism.info">D-Mbs</identifier>
+                <ptr target="https://opacplus.bsb-muenchen.de/permalink/49BVB_BSB/d8vmb2/alma991056704759707356" mimetype="" label="catalogue entry"/>
+              </repository>
+              <identifier>Mus.ms. 1720</identifier>
+            </physLoc>
+            <notesStmt>
+              <annot type="source_description">
+                <p>vl 1 (4 fol.), vl 2 (4 fol.), b (4 fol.)</p>
               </annot>
               <annot type="links">
                 <ptr mimetype=""/>
