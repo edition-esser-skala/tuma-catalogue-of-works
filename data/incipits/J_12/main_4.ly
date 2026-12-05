@@ -7,7 +7,7 @@ notes = \relative c' {
   \partial 4 es4^\partVi b' b b c8 d
   es4 es, r es
   f8 g as b c4 b8 as
-  \grace b as4\trill g r
+  \grace b as4 g r
 }
 
 \score {

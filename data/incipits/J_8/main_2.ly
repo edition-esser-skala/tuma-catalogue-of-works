@@ -8,6 +8,7 @@ notes = \relative c' {
   b4 d16 es
   f8 f, es'
   \grace f16 es8\trill d g,16[ a]
+  b8 b, g''16[ a]
 }
 
 \score {

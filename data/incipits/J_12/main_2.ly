@@ -3,7 +3,7 @@
 
 notes = \relative c' {
   \clef treble
-  \key es \major \time 3/8 \tempoMarkup "Allegretto"
+  \key es \major \time 3/8 \tempoMarkup "Allegro"
   es'8^\partVi d r
   c b r
   as g f

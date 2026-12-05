@@ -6,7 +6,7 @@ notes = \relative c' {
   \key a \minor \time 2/4 \tempoMarkup "Andante"
   e8^\partVi a4 gis8
   e c'4 h8
-  e e,4 gis8
+  e a,4 gis8
   a a, r4
 }
 
