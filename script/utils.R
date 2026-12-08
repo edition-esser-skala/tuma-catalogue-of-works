@@ -74,9 +74,9 @@ save_table <- function(tables,
       )
       if (!is.null(gray_rows))
         addStyle(wb, sheet_name, style = style_gray,
-                 rows = gray_rows + 1, cols = 1:ncol(table), gridExpand = TRUE)
+                 rows = gray_rows + 1, cols = seq_len(ncol(table)), gridExpand = TRUE)
       freezePane(wb, sheet_name, firstRow = TRUE)
-      setColWidths(wb, sheet_name, 1:ncol(table), "auto")
+      setColWidths(wb, sheet_name, seq_len(ncol(table)), "auto")
     }
   )
 
@@ -91,4 +91,21 @@ save_table <- function(tables,
 use_template <- function(template, ...) {
   glue::glue_data(list(...), template, .null = "", .na = "") %>%
     as.character()
+}
+
+
+
+# GT theme ---------------------------------------------------------------
+
+gt_theme_catalogue <- function(data, ...) {
+  gt::tab_options(
+    data,
+    column_labels.font.weight = "bold",
+    row_group.background.color = "grey90",
+    table.align = "left",
+    table_body.hlines.style = "none",
+    table.font.names = "inherit",
+    table.font.size = "100%",
+    ...
+  )
 }

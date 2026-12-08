@@ -55,11 +55,7 @@ print_concordance <- function(catalogue, notes = NULL) {
     fmt_markdown(columns = id) %>% 
     cols_label(id = params$catalogue_prefix) %>% 
     sub_missing(columns = notes, missing_text = "") %>% 
-    tab_options(
-      column_labels.font.weight = "bold",
-      table.align = "left",
-      table_body.hlines.style = "none"
-    )
+    gt_theme_catalogue()
 }
 ```
 

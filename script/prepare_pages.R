@@ -175,6 +175,7 @@ make_work_entry <- function(group, subgroup, number, sources, file, ...) {
       pmap_chr(
         sources,
         \(source, rism_id, ...) {
+          # jarl-ignore undesirable_operator: on purpose
           GLOBAL_sigla <<- c(GLOBAL_sigla, str_split_1(source, " ")[1])
           if_else(
             is.na(rism_id),
@@ -289,27 +290,7 @@ pwalk(work_pages, make_group_page)
 
 # Generate overview page --------------------------------------------------
 
-info("Generating overview table")
-
-overview_template <- '---
-format:
-  html:
-    html-table-processing: none
----
-
-Currently, the catalogue describes {n_works} works, comprising
-
-- [{n_ascertained} works]{{.text-info}} with *ascertained or likely* authorship
-- [{n_lost} works]{{.text-warning}} that have been *lost* but whose existence is sufficiently supported by literature
-- [{n_spurious} works]{{.text-danger}} with *uncertain or spurious* attribution
-
-
-# Overview of works {{.unnumbered}}
-
-```{{=html}}
-{overview_table}
-```
-'
+info("Generating data for overview table")
 
 n_works <- nrow(works)
 n_lost <-
@@ -331,7 +312,7 @@ overview_table_count <-
     n = n(),
     l = sum(str_starts(number, "L")),
     s = sum(str_starts(number, "S")),
-    a = n - l -s,
+    a = n - l -s
   ) %>%
   mutate(
     work_count = str_glue(
@@ -396,25 +377,16 @@ overview_table <-
       ""
     )
   ) %>%
-  select(group_name, id, Title = title, Description, Metadata, Score) %>%
-  gt(groupname_col = "group_name", process_md = TRUE) %>%
-  cols_label(id = catalogue_prefix) %>%
-  fmt_markdown(columns = c("id", "Description", "Metadata", "Score")) %>%
-  tab_options(
-    column_labels.font.weight = "bold",
-    row_group.background.color = "grey90"
-  ) %>%
-  as_raw_html(FALSE)
+  select(group_name, id, Title = title, Description, Metadata, Score)
 
-use_template(
-  overview_template,
+list(
   n_works = n_works,
   n_ascertained = n_ascertained,
   n_lost = n_lost,
   n_spurious = n_spurious,
   overview_table = overview_table
 ) %>%
-  write_file("groups/overview.qmd")
+  write_rds("data_generated/overview_table.rds")
 
 
 
