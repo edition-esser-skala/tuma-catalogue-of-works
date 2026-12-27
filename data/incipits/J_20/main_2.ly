@@ -7,7 +7,7 @@ notes = \relative c' {
   \partial 8 c''8^\partVi a f e
   \grace e f4 c8
   \tuplet 3/2 8 { d16 e f } c8[ b]
-  \grace c16 b8 a f
+  \grace c8 b a f
 }
 
 \score {

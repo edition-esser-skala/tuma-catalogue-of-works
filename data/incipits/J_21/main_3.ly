@@ -7,7 +7,7 @@ notes = \relative c' {
   \tuplet 3/2 4 { e'8^\partVi d cis } fis4 gis,
   a e2
   fis8 gis a h cis d
-  \grace cis4 h2 r4
+  \grace cis8 h2 r4
 }
 
 \score {
