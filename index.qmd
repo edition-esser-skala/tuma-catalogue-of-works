@@ -3,6 +3,9 @@ title-block-banner: images/header.png
 title-block-banner-color: "#FFFFFF"
 nocite: |
   @Armstrong2004, @Deutsch1994, @Preisl2022, @Radant1982
+format:
+  html:
+    toc-depth: 4
 ---
 
 # Introduction {.unnumbered}
