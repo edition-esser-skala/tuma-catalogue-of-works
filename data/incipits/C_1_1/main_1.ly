@@ -3,7 +3,7 @@
 
 notes = \relative c' {
   \clef soprano
-  \key c \major \time 2/2 \autoBeamOff
+  \key c \major \time 2/2 \autoBeamOff \tempoMarkup "Vivace"
   g'1^\partSc
   a2 c
   h a
@@ -16,7 +16,7 @@ text = \lyricmode {
   le -- _
   lu -- _
   ia, al -- _
-  le -- _ \hy
+  le _ \hy
 }
 
 \score {
